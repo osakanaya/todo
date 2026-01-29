@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>TODO</h1>
+
+        <div class="input-section">
+            <div class="input-group">
+                <input type="text" id="todoInput" placeholder="新しいタスクを入力...">
+                <button id="addBtn">追加</button>
+            </div>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">すべて</button>
+            <button class="filter-btn" data-filter="active">未完了</button>
+            <button class="filter-btn" data-filter="completed">完了済み</button>
+        </div>
+
+        <div class="todo-list" id="todoList">
+            <div class="empty-state">タスクがありません</div>
+        </div>
+
+        <div class="stats" id="stats"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
